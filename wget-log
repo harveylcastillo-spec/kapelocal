@@ -1,0 +1,51 @@
+--2026-12-13 19:23:23--  https://jsdelivr.net/
+Resolving jsdelivr.net (jsdelivr.net)... 1.2.3.4
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:25:33--  (try: 2)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:27:45--  (try: 3)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:29:57--  (try: 4)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:32:13--  (try: 5)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:34:30--  (try: 6)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:36:46--  (try: 7)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:39:02--  (try: 8)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:41:22--  (try: 9)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:43:42--  (try:10)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:46:03--  (try:11)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:48:22--  (try:12)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-13 19:50:41--  (try:13)  https://jsdelivr.net/
+Connecting to jsdelivr.net (jsdelivr.net)|1.2.3.4|:443... failed: Network is unreachable.

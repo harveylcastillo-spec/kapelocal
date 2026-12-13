@@ -1,0 +1,32 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { margin: 0; background: #f8f5f2; color: #2c1e16; }
+.navbar { background: #3e2723; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; color: #fff; flex-wrap: wrap; }
+.navbar a { color: #f5ebe0; text-decoration: none; margin-right: 16px; font-weight: bold; }
+.navbar a:hover { text-decoration: underline; }
+.container { max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.card, .box { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.08); margin-bottom: 20px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.split { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; align-items: start; }
+@media (max-width: 768px) { .split { grid-template-columns: 1fr; } }
+.btn { display: inline-block; padding: 8px 14px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; font-size: 14px; font-weight: bold; }
+.btn-coffee { background: #5d4037; color: #fff; }
+.btn-warning { background: #f59e0b; color: #000; }
+.btn-danger { background: #dc2626; color: #fff; }
+.btn-info { background: #0284c7; color: #fff; }
+.btn-secondary { background: #6b7280; color: #fff; }
+.btn-sm { padding: 5px 10px; font-size: 12px; }
+.w-100 { width: 100%; }
+input, select, textarea { width: 100%; padding: 8px 10px; margin: 4px 0 12px; border: 1px solid #ccc; border-radius: 5px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #e5e7eb; padding: 10px; text-align: left; font-size: 14px; }
+th { background: #efebe9; }
+.alert { padding: 12px 16px; border-radius: 6px; margin-bottom: 16px; font-weight: bold; }
+.alert-success { background: #dcfce7; color: #166534; }
+.alert-danger { background: #fee2e2; color: #991b1b; }
+.badge { padding: 4px 8px; border-radius: 4px; font-size: 12px; background: #e5e7eb; font-weight: bold; }
+.filter-bar { display: grid; grid-template-columns: 2fr 1.5fr 1.5fr 1fr; gap: 10px; align-items: center; }
+.filter-bar input, .filter-bar select { margin: 0; }
+.inline-form { display: flex; gap: 6px; align-items: center; }
+.inline-form input, .inline-form select { margin: 0; }
+@media print { .no-print { display: none !important; } }
